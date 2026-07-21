@@ -1,0 +1,25 @@
+project_id = "fldxnjonxlgadiqpfaqn"
+
+[functions.get-qa]
+verify_jwt = false
+
+[functions.get-tenant-info]
+verify_jwt = false
+
+[functions.create-customer]
+verify_jwt = false
+
+[functions.get-customers]
+verify_jwt = false
+
+[functions.create-new-question]
+verify_jwt = false
+
+[functions.get-products-services]
+verify_jwt = false
+
+[functions.log-conversation]
+verify_jwt = false
+
+[functions.get-offers]
+verify_jwt = false
